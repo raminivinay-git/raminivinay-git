@@ -87,69 +87,98 @@ class Developer:
 
 ---
 
+
 ## 🚀 Featured Projects
 
-### 🥈 1. SwaraMitra – Assistive Communication Application
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**An Affordable Assistive Communication Tool for People with Speech Disabilities**
+### 🥈 SwaraMitra
 
-An accessibility-focused application designed to help people with speech disabilities communicate their needs through simple visual interfaces, customizable phrases, and voice assistance.
+**Assistive Communication Application**
+
+An affordable assistive communication solution designed to help people with speech disabilities communicate their needs through visual interfaces and voice assistance.
 
 **Highlights:**
-- Text and symbol-based communication.
-- Multilingual voice assistance.
-- Customizable communication phrases.
-- Emergency alerts and caregiver notifications.
-- Location sharing and safety features.
-- Drawing-based communication.
-- Accessible and simple user interface.
+- Text and symbol-based communication
+- Multilingual voice assistance
+- Customizable phrases
+- Emergency alerts and caregiver notifications
+- Location sharing and safety features
+- Drawing-based communication
+
+**Achievement:** 2nd Prize – Infinity Hackathon 🏆
 
 **Tech:** HTML • CSS • JavaScript
 
-**Achievement:** 2nd Prize – Infinity Hackathon (Team Swastik)
+[GitHub Repository](https://github.com/raminivinay-git/swara_mitra) | [Live Demo](https://raminivinay-git.github.io/swara_mitra/)
 
-🔗 [GitHub Repository](https://github.com/raminivinay-git/swara_mitra)
+</td>
+<td width="50%" valign="top">
 
-🌐 [Live Project](https://raminivinay-git.github.io/swara_mitra/)
+### 📍 PlaceTrack
 
----
+**College Placement Management System**
 
-### 📍 2. PlaceTrack – College Placement Management System
-
-A database-driven web application designed to manage college placement activities by connecting students, administrators, companies, and placement drives.
+A database-driven web application designed to manage college placement activities, connecting students, administrators, companies, and placement drives.
 
 **Highlights:**
-- Student registration and login.
-- Student dashboard.
-- Placement drive management.
-- Student eligibility checking.
-- Application management.
-- Admin dashboard.
-- MySQL database integration.
+- Student registration and login
+- Student dashboard
+- Placement drive management
+- Eligibility checking
+- Application management
+- Admin dashboard
 
 **Tech:** PHP • MySQL • HTML • CSS
 
-🔗 [GitHub Repository](https://github.com/raminivinay-git/PlaceTrack)
+[GitHub Repository](https://github.com/raminivinay-git/PlaceTrack)
 
----
+</td>
+</tr>
 
-### 🎙️ 3. VOCAL_LOCAL – Voice & Visual Hyperlocal Commerce
+<tr>
+<td width="50%" valign="top">
 
-An accessible, picture-first hyperlocal commerce application designed to help elderly and non-literate users shop, sell, and manage local deliveries through voice guidance and visual interfaces.
+### 🎙️ VOCAL_LOCAL
+
+**Voice & Visual Hyperlocal Commerce**
+
+An accessible commerce application designed to help elderly and non-literate users shop, sell, and manage local deliveries through voice guidance and visual interfaces.
 
 **Highlights:**
-- Telugu voice-guided shopping.
-- Vendor, customer, and delivery interfaces.
-- Multilingual voice support.
-- Product catalog and shopping cart.
-- Order tracking and OTP verification.
-- Wallets and transaction statements.
+- Telugu voice-guided shopping
+- Vendor, customer and delivery interfaces
+- Multilingual voice support
+- Product catalog and shopping cart
+- Order tracking and OTP verification
+- Wallets and transaction statements
 
 **Tech:** HTML • CSS • JavaScript
 
-🔗 [GitHub Repository](https://github.com/raminivinay-git/VOCAL_LOCAL)
+[GitHub Repository](https://github.com/raminivinay-git/VOCAL_LOCAL) | [Live Demo](https://raminivinay-git.github.io/VOCAL_LOCAL/)
 
-🌐 [Live Project](https://raminivinay-git.github.io/VOCAL_LOCAL/)
+</td>
+<td width="50%" valign="top">
+
+### 🚀 More Projects Coming Soon
+
+**Learning • Building • Innovating**
+
+Continuously working on new projects and exploring technologies to develop practical solutions.
+
+**Currently exploring:**
+- Artificial Intelligence
+- Machine Learning
+- Full-Stack Development
+- Data Structures & Algorithms
+
+**Goal:** Building impactful real-world applications.
+
+</td>
+</tr>
+</table>
 
 ---
 
