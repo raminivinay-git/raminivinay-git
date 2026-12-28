@@ -31,14 +31,6 @@
 
 ## 👨‍💻 About Me
 
-I'm Vinay Ramini, a Computer Science and Engineering undergraduate passionate about software development, competitive programming, and emerging technologies.
-
-- 🎓 Pursuing B.Tech in Computer Science & Engineering.
-- 💻 Interested in Software Development and Problem Solving.
-- 🌱 Continuously learning and building practical projects.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🚀 Interested in hackathons, innovation, and technology-driven solutions.
-
 ```python
 class Developer:
     def __init__(self):
@@ -243,19 +235,6 @@ A collection of programming projects and problem-solving exercises developed whi
 | Number Guessing Game | Python | Random number guessing |
 | CodeChef Solutions | C / C++ | Competitive programming practice |
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=raminivinay-git&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raminivinay-git&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=raminivinay-git&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
 
 ---
 
