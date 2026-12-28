@@ -1,31 +1,31 @@
 
-&lt;div align="center"&gt;
+<div align="center">
 
 # Hi, I'm Vinay Ramini 👋
 
-&lt;img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1000&amp;color=00C2FF&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=B.Tech+Computer+Science+Student;Google+Student+Ambassador;IIT+Bombay+Aakaar+2027+Campus+Representative;Competitive+Programmer;Building+Real-World+Projects" alt="Typing SVG" /&gt;
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=B.Tech+Computer+Science+Student;Google+Student+Ambassador;IIT+Bombay+Aakaar+2027+Campus+Representative;Competitive+Programmer;Building+Real-World+Projects" alt="Typing SVG" />
 
 ### 💻 B.Tech CSE '29 | Competitive Programming | Software Development
 
-&lt;p align="center"&gt;
-  &lt;a href="https://www.linkedin.com/in/ramini-vinay/"&gt;
-    &lt;img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/&gt;
-  &lt;/a&gt;
-  &lt;a href="https://www.codechef.com/users/ramini_vinay"&gt;
-    &lt;img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&amp;logo=codechef&amp;logoColor=white" alt="CodeChef"/&gt;
-  &lt;/a&gt;
-  &lt;a href="https://www.hackerrank.com/profile/raminivinay777"&gt;
-    &lt;img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank"/&gt;
-  &lt;/a&gt;
-  &lt;a href="https://leetcode.com/u/vinay_1096/"&gt;
-    &lt;img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode"/&gt;
-  &lt;/a&gt;
-  &lt;a href="mailto:raminivinay777@gmail.com"&gt;
-    &lt;img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://www.linkedin.com/in/ramini-vinay/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.codechef.com/users/ramini_vinay">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/raminivinay777">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+  </a>
+  <a href="https://leetcode.com/u/vinay_1096/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="mailto:raminivinay777@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
-&lt;/div&gt;
+</div>
 
 ---
 
@@ -108,7 +108,8 @@ An accessibility-focused application designed to help people with speech disabil
 
 **Achievement:** 2nd Prize – Infinity Hackathon (Team Swastik)
 
-🔗 [GitHub Repository](https://github.com/raminivinay-git/swara_mitra)  
+🔗 [GitHub Repository](https://github.com/raminivinay-git/swara_mitra)
+
 🌐 [Live Project](https://raminivinay-git.github.io/swara_mitra/)
 
 ---
@@ -146,7 +147,8 @@ An accessible, picture-first hyperlocal commerce application designed to help el
 
 **Tech:** HTML • CSS • JavaScript
 
-🔗 [GitHub Repository](https://github.com/raminivinay-git/VOCAL_LOCAL)  
+🔗 [GitHub Repository](https://github.com/raminivinay-git/VOCAL_LOCAL)
+
 🌐 [Live Project](https://raminivinay-git.github.io/VOCAL_LOCAL/)
 
 ---
@@ -155,39 +157,39 @@ An accessible, picture-first hyperlocal commerce application designed to help el
 
 ### 💻 Programming Languages
 
-&lt;p align="center"&gt;
-  &lt;img src="https://skillicons.dev/icons?i=c,cpp,python" alt="C, C++, Python"/&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python" alt="C, C++, Python"/>
+</p>
 
 ### 🌐 Web Technologies
 
-&lt;p align="center"&gt;
-  &lt;img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript"/&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript"/>
+</p>
 
 ### 🗄️ Database
 
-&lt;p align="center"&gt;
-  &lt;img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
+</p>
 
 ### ⚙️ Tools & Platforms
 
-&lt;p align="center"&gt;
-  &lt;img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/&gt;
-  &lt;img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&amp;logo=xampp&amp;logoColor=white" alt="XAMPP"/&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/>
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"/>
+</p>
 
 ---
 
 ## 📚 Currently Learning
 
-&lt;p align="center"&gt;
-  &lt;img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-007ACC?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white"/&gt;
-  &lt;img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"/&gt;
-  &lt;img src="https://img.shields.io/badge/SQL%20%26%20DBMS-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"/&gt;
-  &lt;img src="https://img.shields.io/badge/AI%20%26%20ML-8A2BE2?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white"/&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-007ACC?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL%20%26%20DBMS-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI%20%26%20ML-8A2BE2?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+</p>
 
 - Data Structures and Algorithms.
 - C++ problem solving.
@@ -216,42 +218,42 @@ A collection of programming projects and problem-solving exercises developed whi
 
 ## 📊 GitHub Statistics
 
-&lt;div align="center"&gt;
+<div align="center">
 
-&lt;img src="https://github-readme-stats.vercel.app/api?username=raminivinay-git&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" height="165" alt="GitHub Stats"/&gt;
+<img src="https://github-readme-stats.vercel.app/api?username=raminivinay-git&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
 
-&lt;img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raminivinay-git&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" height="165" alt="Top Languages"/&gt;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raminivinay-git&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
 
-&lt;img src="https://github-readme-streak-stats.herokuapp.com/?user=raminivinay-git&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak"/&gt;
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=raminivinay-git&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-&lt;/div&gt;
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-&lt;div align="center"&gt;
+<div align="center">
 
-&lt;a href="https://github.com/raminivinay-git"&gt;
-  &lt;img src="https://img.icons8.com/ios-glyphs/90/ffffff/github.png" width="45" alt="GitHub"/&gt;
-&lt;/a&gt;
+<a href="https://github.com/raminivinay-git">
+  <img src="https://img.icons8.com/ios-glyphs/90/ffffff/github.png" width="45" alt="GitHub"/>
+</a>
 &nbsp;&nbsp;&nbsp;
-&lt;a href="https://www.linkedin.com/in/ramini-vinay/"&gt;
-  &lt;img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" alt="LinkedIn"/&gt;
-&lt;/a&gt;
+<a href="https://www.linkedin.com/in/ramini-vinay/">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" alt="LinkedIn"/>
+</a>
 &nbsp;&nbsp;&nbsp;
-&lt;a href="mailto:raminivinay777@gmail.com"&gt;
-  &lt;img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="45" alt="Email"/&gt;
-&lt;/a&gt;
+<a href="mailto:raminivinay777@gmail.com">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="45" alt="Email"/>
+</a>
 
-&lt;/div&gt;
+</div>
 
 ---
 
-&lt;div align="center"&gt;
+<div align="center">
 
 ### ✨ Thanks for visiting my profile!
 
-&lt;img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=00C2FF&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Keep+Learning;Keep+Building;Keep+Growing;Happy+Coding!+%F0%9F%9A%80" alt="Footer animation"/&gt;
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00C2FF&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Growing;Happy+Coding!+%F0%9F%9A%80" alt="Footer animation"/>
 
-&lt;/div&gt;
+</div>
