@@ -80,6 +80,7 @@ class Developer:
 ---
 
 
+
 ## 🚀 Featured Projects
 
 <table>
@@ -88,23 +89,25 @@ class Developer:
 
 ### 🥈 SwaraMitra
 
-**Assistive Communication Application**
+**Affordable Assistive Communication Application**
 
-An affordable assistive communication solution designed to help people with speech disabilities communicate their needs through visual interfaces and voice assistance.
+An accessibility-focused application designed to help people with speech disabilities communicate through visual interfaces, customizable phrases, and voice assistance.
 
 **Highlights:**
 - Text and symbol-based communication
 - Multilingual voice assistance
-- Customizable phrases
+- Customizable communication phrases
 - Emergency alerts and caregiver notifications
 - Location sharing and safety features
 - Drawing-based communication
 
-**Achievement:** 2nd Prize – Infinity Hackathon 🏆
-
 **Tech:** HTML • CSS • JavaScript
 
-[GitHub Repository](https://github.com/raminivinay-git/swara_mitra) | [Live Demo](https://raminivinay-git.github.io/swara_mitra/)
+**Achievement:** 2nd Prize – Infinity Hackathon 🏆
+
+🔗 **[GitHub Repository](https://github.com/raminivinay-git/swara_mitra)**
+
+🌐 **[Live Demo](https://raminivinay-git.github.io/swara_mitra/)**
 
 </td>
 <td width="50%" valign="top">
@@ -113,19 +116,22 @@ An affordable assistive communication solution designed to help people with spee
 
 **College Placement Management System**
 
-A database-driven web application designed to manage college placement activities, connecting students, administrators, companies, and placement drives.
+A database-driven web application designed to manage college placement activities by connecting students, administrators, companies, and placement drives.
 
 **Highlights:**
 - Student registration and login
 - Student dashboard
 - Placement drive management
-- Eligibility checking
+- Student eligibility checking
 - Application management
 - Admin dashboard
+- MySQL database integration
 
 **Tech:** PHP • MySQL • HTML • CSS
 
-[GitHub Repository](https://github.com/raminivinay-git/PlaceTrack)
+🔗 **[GitHub Repository](https://github.com/raminivinay-git/PlaceTrack)**
+
+🌐 **[Live Demo](https://placetrack.whf.bz)**
 
 </td>
 </tr>
@@ -135,13 +141,13 @@ A database-driven web application designed to manage college placement activitie
 
 ### 🎙️ VOCAL_LOCAL
 
-**Voice & Visual Hyperlocal Commerce**
+**Voice & Visual Hyperlocal Commerce Application**
 
-An accessible commerce application designed to help elderly and non-literate users shop, sell, and manage local deliveries through voice guidance and visual interfaces.
+An accessible, picture-first commerce platform designed to help elderly and non-literate users shop, sell, and manage local deliveries through voice guidance and visual interfaces.
 
 **Highlights:**
 - Telugu voice-guided shopping
-- Vendor, customer and delivery interfaces
+- Vendor, customer, and delivery interfaces
 - Multilingual voice support
 - Product catalog and shopping cart
 - Order tracking and OTP verification
@@ -149,24 +155,30 @@ An accessible commerce application designed to help elderly and non-literate use
 
 **Tech:** HTML • CSS • JavaScript
 
-[GitHub Repository](https://github.com/raminivinay-git/VOCAL_LOCAL) | [Live Demo](https://raminivinay-git.github.io/VOCAL_LOCAL/)
+🔗 **[GitHub Repository](https://github.com/raminivinay-git/VOCAL_LOCAL)**
+
+🌐 **[Live Demo](https://raminivinay-git.github.io/VOCAL_LOCAL/)**
 
 </td>
 <td width="50%" valign="top">
 
-### 🚀 More Projects Coming Soon
+### 🏦 Bank Management System
 
-**Learning • Building • Innovating**
+**C++ Banking Application**
 
-Continuously working on new projects and exploring technologies to develop practical solutions.
+A beginner-friendly programming project focused on basic banking operations and transaction management.
 
-**Currently exploring:**
-- Artificial Intelligence
-- Machine Learning
-- Full-Stack Development
-- Data Structures & Algorithms
+**Highlights:**
+- Account management
+- Deposit and withdrawal operations
+- Balance inquiry
+- File handling
 
-**Goal:** Building impactful real-world applications.
+**Tech:** C++
+
+🔗 **[GitHub Repository](https://github.com/raminivinay-git/Bank-Management-Application-cpp)**
+
+🌐 **Demo:** Console-based application
 
 </td>
 </tr>
